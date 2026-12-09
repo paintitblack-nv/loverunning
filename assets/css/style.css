@@ -30,6 +30,16 @@ body {
 .active {
     border-bottom: 1px solid #3a3a3a; 
 }
+/* navbar dropdown with dropdown content */
+nav {
+    position: absolute;
+    background-color: #ffffff;
+    width: 100%;
+    left: 0;
+    padding: 01rem;
+    box-shadow: 0 2px 2px #3a3a3a;
+    display: none;
+}
 /*header*/
 header {
     background-color: #ffffffff;
