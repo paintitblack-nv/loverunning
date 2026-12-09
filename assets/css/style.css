@@ -1,3 +1,18 @@
+/* astrisk wildcard selector to reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*general styles*/
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;     
+    /*generic project styles*/
+    color: #3a3a3a;
+}
+
 /*header*/
 header {
     background-color: lightcoral;
@@ -5,6 +20,8 @@ header {
 /*main*/
 main {
     background-color: lightblue;
+    flex: 1 0 auto;
+    /*fills up remaining space in the body*/
 }
 /*footer*/
 footer {
