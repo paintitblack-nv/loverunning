@@ -1,123 +1,128 @@
 /*google fonts import*/
-@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Oswald:wght@200..700&display=swap');
-
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Oswald:wght@200..700&display=swap");
 
 /* astrisk wildcard selector to reset default styles */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 /*general styles*/
 body {
-
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;     
-    /*generic project styles*/
-    color: #3a3a3a;
-    font-family: 'Lato', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  /*generic project styles*/
+  color: #3a3a3a;
+  font-family: "Lato", sans-serif;
 }
 /*header*/
 header {
-    background-color: #ffffff;
-    padding: 0 1rem;
-    position: fixed;
-    z-index: 99;
-    width: 100%;
-    box-shadow: 0 2px 2px #3a3a3a;
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
+  background-color: #ffffff;
+  padding: 0 1rem;
+  position: fixed;
+  z-index: 99;
+  width: 100%;
+  box-shadow: 0 2px 2px #3a3a3a;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
 }
 header a {
-    text-decoration: none;
-    color: inherit;
+  text-decoration: none;
+  color: inherit;
 }
 
 h1 {
-    font-family: 'Oswald', sans-serif;
-    text-transform: uppercase;
-    letter-spacing: 4px;
-    color: #252525;
+  font-family: "Oswald", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  color: #252525;
 }
 #menu {
-    font-size: 110%;
-    letter-spacing: 4px;
-    list-style-type: none;
+  font-size: 110%;
+  letter-spacing: 4px;
+  list-style-type: none;
 }
 #menu li {
-    margin-bottom: 1em;
-
+  margin-bottom: 1em;
 }
 .active {
-    border-bottom: 1px solid #3a3a3a; 
+  border-bottom: 1px solid #3a3a3a;
 }
 /* navbar dropdown with dropdown content */
 nav {
-    position: absolute;
-    background-color: #ffffff;
-    width: 100%;
-    left: 0;
-    padding: 0 1rem;
-    box-shadow: 0 2px 2px #3a3a3a;
-    display: none;
-    top: 100%;
+  position: absolute;
+  background-color: #ffffff;
+  width: 100%;
+  left: 0;
+  padding: 0 1rem;
+  box-shadow: 0 2px 2px #3a3a3a;
+  display: none;
+  top: 100%;
 }
 /*new toggle*/
-#nav-toggle:checked~nav {
-    display: block;
+#nav-toggle:checked ~ nav {
+  display: block;
 }
 #nav-toggle {
-    display: none;
+  display: none;
 }
 .nav-toggle-label {
-    font-size: 2rem;
+  font-size: 2rem;
 }
-
 
 /*main*/
 main {
-    background-color: lightblue;
-    flex: 1 0 auto;
-    margin-top: 47px;
-    /*fills up remaining space in the body*/
+  background-color: lightblue;
+  flex: 1 0 auto;
+  margin-top: 47px;
+  /*fills up remaining space in the body*/
 }
 /*footer*/
-footer {
-    background-color: orange;
+#social-network {
+  align-items: center;
+  padding: 20px 0;
+  display: flex;
+  justify-content: space-evenly;
+  list-style-type: none;
+}
+#social-network i {
+  font-size: 160%;
+  padding: 5%;
+  color: #3a3a3a;
 }
 /*media queries*/
 @media (min-width: 768px) {
-    nav {
-        display: block;
-        position: relative;
-        box-shadow: none;
-        width: fit-content;
-        padding-right: 1rem;
+  nav {
+    display: block;
+    position: relative;
+    box-shadow: none;
+    width: fit-content;
+    padding-right: 1rem;
+  }
+  #menu {
+    display: flex;
+  }
+  #menu li {
+    padding-left: 1rem;
+  }
+  .nav-toggle-label {
+    display: none;
+  }
+  #logo {
+    font-size: 200%;
+    line-height: 75px;
+    margin: 0 0.5rem;
+  }
+  /*main content*/
+  main {
+    margin-top: 75px;
+  }
+  /*large devices (laptops/desktops, 992px and up)*/
+  @media screen and (min-width: 992px) {
+    #menu a:hover {
+      border-bottom: 1px solid #3a3a3a;
     }
-    #menu {
-        display: flex;
-    }
-#menu li {
-        padding-left: 1rem;
-    }
-    .nav-toggle-label {
-        display: none;
-    }
-    #logo {
-        font-size: 200%;
-        line-height: 75px;
-        margin: 0 0.5rem;
-    }
-    /*main content*/
-    main {
-        margin-top: 75px;
-    }
-    /*large devices (laptops/desktops, 992px and up)*/
-    @media screen and (min-width: 992px) {
-        #menu a:hover{
-            border-bottom: 1px solid #3a3a3a;
-        }
-    }
+  }
 }
