@@ -74,10 +74,13 @@ nav {
 
 /*main*/
 main {
-  background-color: lightblue;
   flex: 1 0 auto;
   margin-top: 47px;
   /*fills up remaining space in the body*/
+}
+/*hero section*/
+#hero {
+  background-image: url("../images/hero.jpg") no-repeat center center/cover;
 }
 /*footer*/
 #social-network {
